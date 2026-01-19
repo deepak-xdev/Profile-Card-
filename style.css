@@ -1,0 +1,81 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    height: 400px;
+    width: 400px;
+    background-color: #4070f4;
+    margin-top: 100px;
+     border-radius: 5%;
+}
+.box1{
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pic{
+    height: 110px;
+    width: 110px;
+    border-radius: 50%;
+    background-image: url(my\ pic\ 3.jpg);
+    background-size: cover;
+    margin-top: 40px;
+    border: 3.5px solid white;
+    border-bottom: 3.5px solid  #4070f4; 
+}
+.box2{
+    height: 70%;
+    background-color: whitesmoke;
+    border-bottom-left-radius: 5%;
+    border-bottom-right-radius: 5%;
+     display: flex;
+    justify-content: center; 
+    
+}
+.content{
+    text-align: center;
+    height: 100px;
+   
+   
+}
+.content h2{
+    margin-bottom: 5px;
+}
+.content p{
+    margin-top: 0; 
+}
+.icons{
+    height: 50px;
+    width: 300px;
+    font-size: 30px;
+}
+button{
+    margin-left: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    border:none;
+    margin-top: 10px;
+   height: 35px;
+   width: 120px;
+  background-color:  #4070f4;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.content button:hover{
+background-color:#0e4bf1
+}
+.reaction{
+    height: 100px;
+    width: 300px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.reaction i{
+    margin-right: 5px;
+}
